@@ -53,9 +53,10 @@ jobs:
       - name: Start the test site
         shell: bash
         # Listen on IPv6 too: Chrome tries ::1 first for localhost, and on
-        # Windows a refused connection takes seconds before it falls back
+        # Windows a refused connection takes seconds before it falls back.
+        # Run the script with node: the .bin shim breaks under Git Bash on Windows
         run: |
-          npx http-server -p 8080 -a :: ./packages/side-testkit/fixtures/static > http-server.log 2>&1 &
+          node node_modules/http-server/bin/http-server -p 8080 -a :: ./packages/side-testkit/fixtures/static > http-server.log 2>&1 &
           for i in $(seq 1 30); do
             curl -sf http://localhost:8080/ > /dev/null && exit 0
             sleep 1
