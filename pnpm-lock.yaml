@@ -425,7 +425,7 @@ importers:
         version: 16.0.1
       electron-chromedriver:
         specifier: ^45.2.1
-        version: 45.7.0(supports-color@8.1.1)
+        version: 45.8.2(supports-color@8.1.1)
       electron-log:
         specifier: ^5.4.4
         version: 5.4.4
@@ -504,7 +504,7 @@ importers:
         version: 7.1.5(webpack@5.113.0)
       electron:
         specifier: ^45.2.1
-        version: 45.7.0(supports-color@8.1.1)
+        version: 45.8.2(supports-color@8.1.1)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(electron-builder-squirrel-windows@26.18.0)(supports-color@8.1.1)
@@ -568,7 +568,7 @@ importers:
         version: 4.17.28
       electron:
         specifier: ^45.2.1
-        version: 45.7.0(supports-color@8.1.1)
+        version: 45.8.2(supports-color@8.1.1)
 
   packages/side-code-export:
     dependencies:
@@ -3409,8 +3409,8 @@ packages:
     engines: {node: '>=14.0.0'}
     hasBin: true
 
-  electron-chromedriver@45.7.0:
-    resolution: {integrity: sha512-0nEDcyM4cAKpEftnIXUjvXgI4Qdtm5Cg9cCCfFH0PUqxyxst95tgLNDeLROV4C9Wz5luH8jlIP9vhVL+z7XlSQ==}
+  electron-chromedriver@45.8.2:
+    resolution: {integrity: sha512-4yL3c2nJUqyz5WLDzgsq7iS7TPQL/p7lphC+R7h70nFyV1UnuYOalr2yFEptJAU4nuqpL2SQ0kOAAolvXuBB3A==}
     engines: {node: '>=10.12.0'}
     hasBin: true
 
@@ -3438,8 +3438,8 @@ packages:
     resolution: {integrity: sha512-bO3y10YikuUwUuDUQRM4KfwNkKhnpVO7IPdbsrejwN9/AABJzzTQ4GeHwyzNSrVO+tEH3/Np255a3sVZpZDjvg==}
     engines: {node: '>=8.0.0'}
 
-  electron@45.7.0:
-    resolution: {integrity: sha512-NLIUxheb2Q0rw7f046PrNmL/ZcS16PVq3baFNS2qBkfnvB6W2KQc6vYxaUlbmWHHlQI7zagLGajCxzaXRwCxxw==}
+  electron@45.8.2:
+    resolution: {integrity: sha512-m8Nk0X0bvjDBzMiFaOAW55ZuL/Bd8E76RpWfKCLDnQSNck+pVjAVybLfSAd5ju6boPpZsetOKpTs/7/RND9mTQ==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -9500,7 +9500,7 @@ snapshots:
       - electron-builder-squirrel-windows
       - supports-color
 
-  electron-chromedriver@45.7.0(supports-color@8.1.1):
+  electron-chromedriver@45.8.2(supports-color@8.1.1):
     dependencies:
       '@electron/get': 2.0.3(supports-color@8.1.1)
       extract-zip: 2.0.1(supports-color@8.1.1)
@@ -9559,7 +9559,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron@45.7.0(supports-color@8.1.1):
+  electron@45.8.2(supports-color@8.1.1):
     dependencies:
       '@electron-internal/extract-zip': 1.0.8
       '@electron/get': 5.1.0(supports-color@8.1.1)
